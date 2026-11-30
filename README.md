@@ -9,7 +9,7 @@ Dashboard acadêmico demonstrativo para estudantes de Direito.
 - Painel com áreas do Direito
 
 ## Como abrir
-Abra o arquivo `index.html` em um navegador.
+Abra o arquivo `index.html` em um navegador
 
 ## Tecnologias
 HTML, CSS e JavaScript.
