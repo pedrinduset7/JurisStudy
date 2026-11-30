@@ -1,8 +1,9 @@
 # Alunos:
-- Pedro Vinicyus - 01898942
-- Endriw Victor  - 01912045
-- Ana Laura      - 01896688
-- Yuri Fernandes - 1917932
+- Pedro Vinicyus  - 01898942
+- Endriw Victor   - 01912045
+- Ana Laura       - 01896688
+- Yuri Fernandes  - 1917932
+- André Guilherme - 01893444
 
 ## JurisStudy
 
