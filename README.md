@@ -5,6 +5,8 @@
 - Yuri Fernandes  - 1917932
 - André Guilherme - 01893444
 
+## Site: https://pedrinduset7.github.io/JurisStudy/
+
 ## JurisStudy
 
 Dashboard acadêmico demonstrativo para estudantes de Direito.
