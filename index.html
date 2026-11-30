@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JurisStudy | Painel do estudante de Direito</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+<div class="brand"><span class="brand-mark">⚖</span><span>JurisStudy</span></div>
+<div class="nav-label">MENU PRINCIPAL</div>
+<nav class="nav">
+<a class="active" href="#inicio"><span class="ico">▦</span><span>Dashboard</span></a>
+<a href="#tarefas"><span class="ico">☑</span><span>Minhas tarefas</span></a>
+<a href="#calendario"><span class="ico">▣</span><span>Calendário</span></a>
+<a href="#areas"><span class="ico">§</span><span>Áreas do Direito</span></a>
+</nav>
+<div class="nav-label">ACOMPANHAMENTO</div>
+<nav class="nav"><a href="#progresso"><span class="ico">↗</span><span>Meu progresso</span></a></nav>
+<div class="side-bottom"><strong>⚖ Conhecimento e justiça</strong><p>Organize seus estudos hoje para construir sua jornada jurídica.</p></div>
+</aside>
+<main class="main" id="inicio">
+<header class="topbar"><div><div class="eyebrow">Área do estudante</div><h1>Seu painel acadêmico</h1></div><div class="user"><div class="avatar">JS</div><div><strong>Estudante</strong><small>Curso de Direito</small></div></div></header>
+<section class="welcome"><div><h2>Olá, futuro(a) profissional do Direito! ⚖</h2><p>Organize suas leituras, atividades e prazos acadêmicos em um só lugar.</p></div><div class="date-pill" id="todayText">📅 Hoje</div></section>
+<section class="stats">
+<div class="stat"><div class="stat-top">Tarefas totais <span class="stat-icon">☷</span></div><div class="stat-num" id="totalCount">0</div><div class="stat-note">Atividades cadastradas</div></div>
+<div class="stat"><div class="stat-top">Concluídas <span class="stat-icon">✓</span></div><div class="stat-num" id="doneCount">0</div><div class="stat-note">Tarefas finalizadas</div></div>
+<div class="stat"><div class="stat-top">Pendentes <span class="stat-icon">◷</span></div><div class="stat-num" id="pendingCount">0</div><div class="stat-note">Para organizar</div></div>
+<div class="stat"><div class="stat-top">Progresso <span class="stat-icon">↗</span></div><div class="stat-num" id="progressCount">0%</div><div class="stat-note">Do total de tarefas</div></div>
+</section>
+<div class="content-grid"><div>
+<section class="panel" id="tarefas"><div class="panel-head"><div><h3>Minha To-Do List</h3><div class="sub">Cadastre atividades, leituras e avaliações</div></div><button class="btn" onclick="document.getElementById('taskInput').focus()">+ Nova tarefa</button></div>
+<form class="task-form" id="taskForm"><input id="taskInput" placeholder="Ex.: Ler capítulo de Direito Constitucional..." maxlength="100" required><select id="taskType" aria-label="Tipo de atividade"><option value="Leitura">Leitura</option><option value="Trabalho">Trabalho</option><option value="Prova">Prova</option></select><input id="taskDate" type="date" aria-label="Prazo"><button class="btn" type="submit">Adicionar</button></form>
+<div class="filters"><button class="filter active" data-filter="all">Todas</button><button class="filter" data-filter="pending">Pendentes</button><button class="filter" data-filter="done">Concluídas</button></div><div class="task-list" id="taskList"></div></section>
+<section class="panel" id="calendario"><div class="panel-head"><div><h3>Semana de estudos</h3><div class="sub">Planeje sua rotina acadêmica</div></div><span class="tag">Agenda</span></div><div class="week" id="weekDays"></div></section>
+</div><div>
+<section class="panel" id="progresso"><div class="panel-head"><div><h3>Seu progresso</h3><div class="sub">Acompanhe suas atividades concluídas</div></div></div><div class="progress-wrap"><div class="circle" id="progressCircle" style="--progress:0%"><div class="circle-inner" id="circleText">0%</div></div><div class="progress-copy"><strong id="progressTitle">Vamos começar!</strong><p id="progressDesc">Conclua tarefas para acompanhar seu avanço.</p></div></div></section>
+<section class="panel" id="areas"><div class="panel-head"><div><h3>Áreas do Direito</h3><div class="sub">Organize as matérias por área</div></div></div>
+<div class="area-list">
+<div class="area-row"><div class="area-icon">🏛</div><div class="area-info"><strong>Direito Constitucional</strong><small>Constituição e direitos fundamentais</small><div class="mini-bar"><span style="width:68%"></span></div></div></div>
+<div class="area-row"><div class="area-icon">⚖</div><div class="area-info"><strong>Direito Civil</strong><small>Pessoas, obrigações e contratos</small><div class="mini-bar"><span style="width:52%"></span></div></div></div>
+<div class="area-row"><div class="area-icon">📜</div><div class="area-info"><strong>Direito Penal</strong><small>Teoria do crime e legislação</small><div class="mini-bar"><span style="width:40%"></span></div></div></div>
+<div class="area-row"><div class="area-icon">👥</div><div class="area-info"><strong>Direito do Trabalho</strong><small>Relações de trabalho</small><div class="mini-bar"><span style="width:35%"></span></div></div></div>
+<div class="area-row"><div class="area-icon">🏢</div><div class="area-info"><strong>Direito Administrativo</strong><small>Administração pública</small><div class="mini-bar"><span style="width:60%"></span></div></div></div>
+<div class="area-row"><div class="area-icon">🌐</div><div class="area-info"><strong>Direito Internacional</strong><small>Relações entre Estados</small><div class="mini-bar"><span style="width:25%"></span></div></div></div>
+</div></section>
+<section class="panel"><div class="panel-head"><div><h3>Dica de estudo</h3><div class="sub">Estratégia para a rotina jurídica</div></div></div><p class="tip">📚 Ao estudar uma matéria, leia o conceito, consulte a legislação relacionada e faça um resumo com suas próprias palavras. Resolver questões também ajuda a fixar o conteúdo.</p></section>
+</div></div>
+<div class="footer">JurisStudy • Painel acadêmico demonstrativo para estudantes de Direito</div>
+</main></div>
+<script src="assets/js/app.js" defer></script>
+</body></html>
